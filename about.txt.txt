@@ -5,3 +5,5 @@ Section: BSIT 2-A
 This is my first GitHub practice project
 
 I am currently learning Github Desktop
+
+My goalis to improve my skills in web development
