@@ -1,0 +1,5 @@
+Name:Earll John Cayas 
+Course:BS Information Technology
+Section: BSIT 2-A
+
+This is my first GitHub practice project
